@@ -1,16 +1,27 @@
-## Hi there 👋
+## Bonjour, moi c'est William 👋
 
-<!--
-**William0Cyber/William0Cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Futur administrateur systèmes, réseaux et cybersécurité, basé à **Brest**.
 
-Here are some ideas to get you started:
+Je suis admis au **CESI de Brest** dans la formation Administrateur systèmes, réseaux et cybersécurité, et je cherche une **alternance à partir de septembre 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+En attendant, je monte des infrastructures complètes dans mon homelab et je documente tout ici : ce que j'ai fait, pourquoi, et les problèmes que j'ai dû résoudre.
+
+---
+
+### 🛠️ Projets
+
+| Projet | Contenu | État |
+|---|---|---|
+| [Réseau d'une PME](https://github.com/William0Cyber/HomeLab-Reseau-PME) | pfSense, Active Directory, GPO, partage NTFS, VLAN, règles de pare-feu | ✅ Terminé |
+| Parc informatique et ticketing | Serveur Debian, GLPI | 🔜 Prochain |
+| Supervision et sauvegardes | Zabbix, sauvegardes automatisées | 🔜 À venir |
+| Scripts d'administration | PowerShell et Bash | 🔜 À venir |
+| Sécurité | Wazuh, VPN, durcissement selon l'ANSSI | 🔜 À venir |
+
+---
+
+### 💻 Ce que j'utilise
+
+**Réseau :** pfSense · VLAN 802.1Q · DHCP · DNS · règles de pare-feu  
+**Systèmes :** Windows Server · Active Directory · GPO · Windows 11  
+**Outils :** Hyper-V · PowerShell · Git
