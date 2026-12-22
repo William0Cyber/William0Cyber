@@ -31,7 +31,9 @@ Parcours terminés sur TryHackMe :
 
 Compétition : participation en équipe à l'**EHAX CTF 2026**.
 
-Outils pratiqués : Nmap, Burp Suite, Gobuster, John the Ripper, SQLMap.
+Badges notables : OWASP Top 10, Metasploit, Blue (exploitation d'EternalBlue), Networking Nerd.
+
+Outils pratiqués : Nmap, Burp Suite, Metasploit, Gobuster, John the Ripper, SQLMap.
 
 ---
 
