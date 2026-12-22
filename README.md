@@ -20,6 +20,13 @@ En attendant, je monte des infrastructures complètes dans mon homelab et je doc
 
 ---
 
+### 🎯 Cybersécurité
+
+Je pratique sur **TryHackMe** depuis 2024 : [mon profil](https://tryhackme.com/p/AKuuMa), classé dans le **top 3 %**.
+Outils pratiqués : Nmap, Burp Suite, Gobuster, John the Ripper, SQLMap.
+
+---
+
 ### 💻 Ce que j'utilise
 
 **Réseau :** pfSense · VLAN 802.1Q · DHCP · DNS · règles de pare-feu  
