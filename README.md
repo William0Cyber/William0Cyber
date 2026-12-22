@@ -13,8 +13,8 @@ En attendant, je monte des infrastructures complètes dans mon homelab et je doc
 | Projet | Contenu | État |
 |---|---|---|
 | [Réseau d'une PME](https://github.com/William0Cyber/HomeLab-Reseau-PME) | pfSense, Active Directory, GPO, partage NTFS, VLAN, règles de pare-feu | ✅ Terminé |
-| Parc informatique et ticketing | Serveur Debian, GLPI | 🔜 Prochain |
-| Supervision et sauvegardes | Zabbix, sauvegardes automatisées | 🔜 À venir |
+| [Helpdesk et inventaire](https://github.com/William0Cyber/HomeLab-GLPI) | Debian, Apache, MariaDB, GLPI relié à l'Active Directory, inventaire automatique | ✅ Terminé |
+| Supervision et sauvegardes | Zabbix, sauvegardes automatisées | 🔜 Prochain |
 | Scripts d'administration | PowerShell et Bash | 🔜 À venir |
 | Sécurité | Wazuh, VPN, durcissement selon l'ANSSI | 🔜 À venir |
 
@@ -42,5 +42,6 @@ Outils pratiqués : Nmap, Burp Suite, Metasploit, Gobuster, John the Ripper, SQL
 ### 💻 Ce que j'utilise
 
 **Réseau :** pfSense · VLAN 802.1Q · DHCP · DNS · règles de pare-feu  
-**Systèmes :** Windows Server · Active Directory · GPO · Windows 11  
-**Outils :** Hyper-V · PowerShell · Git
+**Systèmes :** Windows Server · Active Directory · GPO · Windows 11 · Debian  
+**Applications :** GLPI · Apache · MariaDB  
+**Outils :** Hyper-V · PowerShell · Bash · SSH · tcpdump · Git
