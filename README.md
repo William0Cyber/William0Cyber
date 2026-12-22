@@ -29,6 +29,8 @@ Parcours terminés sur TryHackMe :
 - **Cyber Security 101** (mars 2025)
 - **Jr Penetration Tester** (avril 2025)
 
+Sur la **PortSwigger Web Security Academy** (créateurs de Burp Suite) : **61 labs résolus**, dont 37 de niveau Practitioner, et le parcours **Server-side vulnerabilities** terminé.
+
 Compétition : participation en équipe à l'**EHAX CTF 2026**.
 
 Badges notables : OWASP Top 10, Metasploit, Blue (exploitation d'EternalBlue), Networking Nerd.
